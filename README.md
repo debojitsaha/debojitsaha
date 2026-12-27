@@ -93,10 +93,8 @@
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="32" alt=""/> GitHub stats</h2>
 
-<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=debojitsaha&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies"/></a>
-<br><br>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=debojitsaha&show_icons=true&locale=en&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=debojitsaha&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=debojitsaha&show_icons=true&locale=en&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=debojitsaha&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages"/>
 <br><br>
 <img src="https://streak-stats.demolab.com?user=debojitsaha&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
 <br><br>
