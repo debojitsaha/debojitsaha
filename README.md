@@ -16,7 +16,7 @@
   <a href="https://hashnode.com/@debojitsaha"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/></a>
 </p>
 
-<h2 align="center">Why hire me</h2>
+<h3 align="center">Why hire me</h3>
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 <table align="center" width="100%">
@@ -36,7 +36,7 @@
 </tr>
 </table>
 
-<h2 align="center">Proof of work: merged open source</h2>
+<h3 align="center">Proof of work: merged open source</h3>
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
