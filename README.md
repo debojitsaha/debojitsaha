@@ -97,7 +97,7 @@
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=debojitsaha&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages"/>
 <br><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=debojitsaha&theme=tokyonight&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=debojitsaha&theme=github-dark-blue&hide_border=true&background=00000000">
   <img src="https://streak-stats.demolab.com?user=debojitsaha&theme=default&hide_border=true" alt="GitHub streak"/>
 </picture>
 <br><br>
