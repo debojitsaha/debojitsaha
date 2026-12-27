@@ -56,8 +56,6 @@
 | **SNAGLINE** (flags loops in agent runs) | [#1016](https://github.com/Under-Research-Labs/SNAGLINE/pull/1016) · [#989](https://github.com/Under-Research-Labs/SNAGLINE/pull/989) · [#820](https://github.com/Under-Research-Labs/SNAGLINE/pull/820) | safer `pull_request_target` workflows · bool thresholds rejected · shell commands inspected when the resource is missing |
 | **cadence-web** | [#1681](https://github.com/cadence-workflow/cadence-web/pull/1681) | child workflow links open in a new tab |
 
-<p align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Adebojitsaha+is%3Amerged+-user%3Adebojitsaha">All merged PRs</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3Adebojitsaha+is%3Aopen+-user%3Adebojitsaha">In review now</a> (fabric.js, TypeORM, cadence-web)</p>
-
 ---
 
 ### Stack
