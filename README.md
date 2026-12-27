@@ -14,7 +14,7 @@
   <a href="https://x.com/debojitsaha_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://dev.to/debojit_writes"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to"/></a>
   <a href="https://hashnode.com/@debojitsaha"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Adebojitsaha+is%3Amerged+-user%3Adebojitsaha"><img src="https://img.shields.io/badge/Merged%20OSS%20PRs-11-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="11 merged open-source PRs"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Adebojitsaha+is%3Amerged+-user%3Adebojitsaha"><img src="https://img.shields.io/badge/Merged_OSS_PRs-11-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="11 merged open-source PRs"/></a>
 </p>
 
 <p align="center">I build AI agents and media tools for the web. SDE at Give India. Before that I built canvas editors and video pipelines for ad creatives at Zocket.</p>
@@ -83,9 +83,9 @@
 <img src="https://img.shields.io/badge/MCP-6366F1?style=for-the-badge" alt="MCP"/>
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant"/>
-<img src="https://img.shields.io/badge/Fabric.js-FF6600?style=for-the-badge" alt="Fabric.js"/>
+<img src="https://img.shields.io/badge/Fabric.js-FF6600?style=for-the-badge&logoColor=white" alt="Fabric.js"/>
 <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
-<img src="https://img.shields.io/badge/HLS-333333?style=for-the-badge" alt="HLS"/>
+<img src="https://img.shields.io/badge/HLS%20Streaming-333333?style=for-the-badge&logoColor=white" alt="HLS"/>
 
 </div>
 
@@ -96,7 +96,10 @@
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=debojitsaha&show_icons=true&locale=en&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats"/>
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=debojitsaha&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages"/>
 <br><br>
-<img src="https://streak-stats.demolab.com?user=debojitsaha&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=debojitsaha&theme=tokyonight&hide_border=true">
+  <img src="https://streak-stats.demolab.com?user=debojitsaha&theme=default&hide_border=true" alt="GitHub streak"/>
+</picture>
 <br><br>
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=debojitsaha&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Contribution graph"/>
 
