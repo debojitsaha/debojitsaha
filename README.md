@@ -34,7 +34,7 @@
 <p align="left">Parses UPI narrations from 12 Indian banks, scores tagging on a trap-heavy eval set, and checks every AI answer with a LangGraph judge that abstains when it can't verify the numbers. <a href="https://upi-lab.netlify.app"><b>Live demo</b></a></p>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Artist%20Palette.png" width="52" alt=""/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Artist%20Palette.png" width="52" alt=""/>
 <h3><a href="https://github.com/debojitsaha/kanvaskit-lite">kanvaskit-lite</a></h3>
 <p align="left">Starter kit for a browser image editor on Fabric.js and React.</p>
 </td>
