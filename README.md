@@ -16,29 +16,28 @@
   <a href="https://hashnode.com/@debojitsaha"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/></a>
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" alt=""/> Why hire me</h2>
+<h2 align="center">Why hire me</h2>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <table align="center" width="100%">
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="52" alt=""/>
 <h3>I build AI agents<br>that check their own answers</h3>
 <p align="left">Supervisor and specialist agents with a judge that catches hallucinated claims. <a href="https://github.com/debojitsaha/upi-lab"><b>upi-lab</b></a> parses UPI data from 12 Indian banks and checks every AI answer with a LangGraph judge that abstains when it can't verify the numbers.</p>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="52" alt=""/>
 <h3>I fix the libraries<br>I build on</h3>
 <p align="left"><b>11 merged PRs</b> in other people's repos: Shaka Player, react-hook-form, obscura, SNAGLINE and cadence-web. Each one starts by reproducing the bug, then the smallest fix with tests.</p>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Film%20Projector.png" width="52" alt=""/>
 <h3>I ship media tools<br>end to end</h3>
 <p align="left">Canvas editors on Fabric.js, adaptive HLS streaming with FFmpeg, and <a href="https://github.com/debojitsaha/bedside"><b>bedside</b></a>: desktop app, browser extension, iPhone and Android apps that control what's playing on your computer. <a href="https://github.com/debojitsaha/bedside/releases/tag/v1.0.0">v1.0.0</a></p>
 </td>
 </tr>
 </table>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="32" alt=""/> Proof of work: merged open source</h2>
+<h2 align="center">Proof of work: merged open source</h2>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
   <a href="https://github.com/shaka-project"><img src="https://github.com/shaka-project.png" width="48" alt="Shaka Project"/></a>&nbsp;&nbsp;
